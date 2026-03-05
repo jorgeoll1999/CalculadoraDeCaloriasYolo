@@ -1,0 +1,58 @@
+## Entorno virtual (no se sube)
+.venv/
+venv/
+
+## Cachés de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+## Checkpoints de Jupyter
+.ipynb_checkpoints/
+
+## Dataset grande (imágenes y labels crudos — demasiado pesado para GitHub)
+content/dataset/images/
+content/dataset/labels/
+content/datos/
+content/content.zip
+content.zip
+
+## Carpeta de tareas de anotacion CVAT (imágenes originales sin procesar)
+task/
+
+## Archivos temporales
+dry_run.txt
+*.cache
+content/dataset/labels.cache
+
+## Modelos base (muy pesados: 45-55 MB cada uno)
+## Descomenta si quieres subirlos igual:
+# yolo11m-seg.pt
+# yolov8m-seg.pt
+yolo11m-seg.pt
+yolov8m-seg.pt
+
+## Runs de entrenamiento (pesados, salvo el mejor)
+runs/
+
+## Imágenes de inferencia generadas
+*_inferencia_viz.jpg
+
+## Scripts temporales de utilidad
+apply_fixes.py
+verify_fixes.py
+extract_nb.py
+get_runs.py
+nb_local.txt
+nb_a100.txt
+run_results.txt
+verify_out.txt
+
+## SÍ subir (metadatos, splits, config, notebook principal)
+!content/listaFinal.txt
+!content/tablanutricional.json
+!content/dataset/
+!content/dataset/splits/
+!content/dataset/splits/*.txt
+!content/dataset/dataset.yaml

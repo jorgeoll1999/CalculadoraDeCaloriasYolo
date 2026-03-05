@@ -1,0 +1,1027 @@
+content/dataset/images/pimineto preparado_106.jpg
+content/dataset/images/cuy__cuy asado_012.jpg
+content/dataset/images/chancho__fritada_061.jpg
+content/dataset/images/cuy__cuy frito_175.jpg
+content/dataset/images/choclo_028.jpg
+content/dataset/images/pollo__pollo estofado ecuatoriano_129.jpg
+content/dataset/images/papas__papas fritas_041.jpg
+content/dataset/images/cuy__cuy frito_023.jpg
+content/dataset/images/pollo__pollo asado_159.jpg
+content/dataset/images/tostado_050.jpg
+content/dataset/images/chancho__carne de cerdo cocida_050.jpeg
+content/dataset/images/chochos_049.jpg
+content/dataset/images/pimineto preparado_117.jpg
+content/dataset/images/brocoli_079.jpg
+content/dataset/images/seco de chivo_152.jpg
+content/dataset/images/tomate_051.jpg
+content/dataset/images/papas__papas cocinadas_008.jpg
+content/dataset/images/seco de chivo_168.jpg
+content/dataset/images/yuca__yuca frita_071.webp
+content/dataset/images/guatita_021.jpeg
+content/dataset/images/pezcado__pescado al horno_116.jpg
+content/dataset/images/pimineto preparado_009.jpg
+content/dataset/images/lechuga_149.jpg
+content/dataset/images/papas__pure de papa_054.webp
+content/dataset/images/garbanzos__garbanzos cocidos_091.jpeg
+content/dataset/images/ceviche__ceviche de pescado_096.webp
+content/dataset/images/arroz_111.jpeg
+content/dataset/images/pollo__pollo estofado ecuatoriano_190.jpg
+content/dataset/images/cuy__cuy asado_003.jpg
+content/dataset/images/frejol__menestra de frejol rojo_095.jpeg
+content/dataset/images/tomate_034.jpg
+content/dataset/images/chancho__hornado ecuatoriano_083.webp
+content/dataset/images/carne__carne_asada_136.jpeg
+content/dataset/images/garbanzos__garbanzos cocidos_058.jpeg
+content/dataset/images/carne__carne_asada_028.jpeg
+content/dataset/images/carne__carne_asada_037.jpeg
+content/dataset/images/hamburguesa_152.jpg
+content/dataset/images/ceviche__ceviche de concha_003.jpg
+content/dataset/images/papas__papas fritas_106.jpg
+content/dataset/images/arroz_071.jpeg
+content/dataset/images/pollo__pollo estofado ecuatoriano_121.jpg
+content/dataset/images/pollo__pollo asado_102.jpg
+content/dataset/images/chancho__hornado ecuatoriano_076.jpg
+content/dataset/images/tacos_140.jpg
+content/dataset/images/camaron__camarones al ajillo_106.jpg
+content/dataset/images/papas__pure de papa_022.jpg
+content/dataset/images/tacos_187.jpg
+content/dataset/images/pezcado__pescado a la plancha_068.jpg
+content/dataset/images/guatita_200.jpeg
+content/dataset/images/zanahoria_140.jpg
+content/dataset/images/habas_135.jpeg
+content/dataset/images/chochos_006.jpg
+content/dataset/images/pezcado__pescado a la plancha_059.jpg
+content/dataset/images/papas__tortilla de papa ecuatoriana_189.jpeg
+content/dataset/images/patacon_085.jpeg
+content/dataset/images/fideos_170.jpeg
+content/dataset/images/pezcado__pescado al horno_049.jpg
+content/dataset/images/carne__carne_estofada_169.jpeg
+content/dataset/images/arroz_112.jpeg
+content/dataset/images/lechuga_131.jpg
+content/dataset/images/cuy__cuy asado_087.jpg
+content/dataset/images/choclo_064.jpg
+content/dataset/images/hot_dog_035.jpg
+content/dataset/images/cuy__cuy frito_098.jpg
+content/dataset/images/chancho__carne de cerdo cocida_187.jpg
+content/dataset/images/pezcado__pescado frito_172.jpg
+content/dataset/images/encebollado_132.jpeg
+content/dataset/images/ceviche__ceviche de camarón_152.jpg
+content/dataset/images/carne__carne_estofada_005.jpeg
+content/dataset/images/locro de papa_081.jpeg
+content/dataset/images/papas__papas cocinadas_052.jpg
+content/dataset/images/guatita_188.jpeg
+content/dataset/images/camaron__camarones al ajillo_013.jpg
+content/dataset/images/pezcado__pescado frito_013.jpg
+content/dataset/images/seco de chivo_031.jpg
+content/dataset/images/chancho__fritada_091.jpeg
+content/dataset/images/hamburguesa_112.jpg
+content/dataset/images/pan_143.png
+content/dataset/images/tomate_110.jpg
+content/dataset/images/encebollado_186.jpeg
+content/dataset/images/guatita_160.jpeg
+content/dataset/images/carne__carne_frita_179.jpeg
+content/dataset/images/zanahoria_027.jpg
+content/dataset/images/papas__papas cocinadas_138.jpg
+content/dataset/images/pizza_024.jpg
+content/dataset/images/chancho__carne de cerdo cocida_084.jpg
+content/dataset/images/pezcado__pescado frito_076.jpg
+content/dataset/images/fideos_001.jpeg
+content/dataset/images/choclo_135.jpg
+content/dataset/images/encebollado_019.jpeg
+content/dataset/images/cangrejos_187.jpg
+content/dataset/images/cebolla_099.jpg
+content/dataset/images/camaron__camarones cocidos_131.jpeg
+content/dataset/images/carne__carne_asada_071.jpeg
+content/dataset/images/pollo__pollo asado_152.jpg
+content/dataset/images/chancho__carne de cerdo cocida_101.jpg
+content/dataset/images/chancho__carne de cerdo cocida_115.jpeg
+content/dataset/images/hamburguesa_022.jpg
+content/dataset/images/tomate_057.jpg
+content/dataset/images/fideos_056.jpeg
+content/dataset/images/tomate_199.jpg
+content/dataset/images/brocoli_158.jpg
+content/dataset/images/tomate_099.jpg
+content/dataset/images/yuca__yuca cocida_090.jpg
+content/dataset/images/habas_123.jpeg
+content/dataset/images/verde__empanadas de verde_116.jpg
+content/dataset/images/lechuga_023.jpg
+content/dataset/images/seco de chivo_071.jpg
+content/dataset/images/pollo__pollo estofado ecuatoriano_169.jpg
+content/dataset/images/camaron__camarones cocidos_070.jpeg
+content/dataset/images/lechuga_039.jpg
+content/dataset/images/tacos_105.jpg
+content/dataset/images/camaron__camarones cocidos_085.jpeg
+content/dataset/images/pezcado__pescado frito_077.jpg
+content/dataset/images/pollo__pollo asado_033.jpg
+content/dataset/images/mote_071.jpg
+content/dataset/images/pezcado__pescado al horno_075.jpg
+content/dataset/images/tostado_195.jpg
+content/dataset/images/pezcado__pescado al horno_018.jpg
+content/dataset/images/garbanzos__garbanzos cocidos_051.jpeg
+content/dataset/images/chancho__chicharron_174.jpg
+content/dataset/images/pimineto preparado_041.jpg
+content/dataset/images/pimineto preparado_188.jpg
+content/dataset/images/chancho__carne de cerdo cocida_165.jpeg
+content/dataset/images/ceviche__ceviche de concha_157.jpg
+content/dataset/images/papas__pure de papa_001.jpg
+content/dataset/images/pizza_145.jpg
+content/dataset/images/habas_102.jpeg
+content/dataset/images/chancho__fritada_036.jpg
+content/dataset/images/ceviche__ceviche de concha_119.jpg
+content/dataset/images/carne__carne_asada_115.jpeg
+content/dataset/images/encebollado_048.jpeg
+content/dataset/images/camaron__camarones al ajillo_060.jpg
+content/dataset/images/encebollado_104.jpeg
+content/dataset/images/pezcado__pescado frito_146.jpg
+content/dataset/images/ceviche__ceviche de pescado_094.webp
+content/dataset/images/chochos_108.jpg
+content/dataset/images/garbanzos__garbanzos cocidos_106.jpeg
+content/dataset/images/pezcado__pescado frito_190.jpg
+content/dataset/images/frejol__menestra de frejol rojo_108.jpeg
+content/dataset/images/carne__carne_estofada_069.jpeg
+content/dataset/images/pezcado__pescado al horno_147.jpg
+content/dataset/images/fideos_018.jpeg
+content/dataset/images/ceviche__ceviche de pescado_060.jpg
+content/dataset/images/carne__carne_frita_082.jpeg
+content/dataset/images/ceviche__ceviche de camarón_007.jpg
+content/dataset/images/hamburguesa_177.jpg
+content/dataset/images/yuca__yuca cocida_039.jpg
+content/dataset/images/brocoli_107.jpg
+content/dataset/images/chancho__hornado ecuatoriano_119.jpeg
+content/dataset/images/papas__pure de papa_136.jpg
+content/dataset/images/carne__carne_frita_089.jpeg
+content/dataset/images/chancho__chicharron_131.jpg
+content/dataset/images/habas_173.jpeg
+content/dataset/images/cuy__cuy asado_170.jpg
+content/dataset/images/chochos_020.jpg
+content/dataset/images/cuy__cuy frito_005.jpg
+content/dataset/images/papas__pure de papa_063.webp
+content/dataset/images/pollo__pollo estofado ecuatoriano_142.jpg
+content/dataset/images/cebolla_064.jpg
+content/dataset/images/papas__papas cocinadas_194.jpg
+content/dataset/images/verde__bolon de verde_158.jpg
+content/dataset/images/pezcado__pescado a la plancha_062.jpg
+content/dataset/images/habas_118.jpeg
+content/dataset/images/tacos_198.jpg
+content/dataset/images/verde__empanadas de verde_032.jpg
+content/dataset/images/habas_006.jpeg
+content/dataset/images/choclo_114.jpg
+content/dataset/images/cangrejos_070.jpg
+content/dataset/images/mote_007.jpg
+content/dataset/images/yuca__yuca frita_073.jpg
+content/dataset/images/cangrejos_068.jpg
+content/dataset/images/camaron__camarones cocidos_057.jpeg
+content/dataset/images/arroz_194.jpg
+content/dataset/images/camaron__camarones cocidos_166.jpeg
+content/dataset/images/pezcado__pescado a la plancha_057.jpg
+content/dataset/images/habas_093.jpeg
+content/dataset/images/encebollado_025.jpeg
+content/dataset/images/pezcado__pescado a la plancha_190.jpg
+content/dataset/images/chancho__fritada_158.jpeg
+content/dataset/images/chancho__carne de cerdo cocida_012.jpeg
+content/dataset/images/hot_dog_168.jpg
+content/dataset/images/tomate_169.jpg
+content/dataset/images/ceviche__ceviche de concha_122.jpg
+content/dataset/images/choclo_066.webp
+content/dataset/images/yuca__yuca frita_143.jpg
+content/dataset/images/tomate_054.jpg
+content/dataset/images/pollo__pollo asado_053.jpg
+content/dataset/images/pimineto preparado_161.jpg
+content/dataset/images/pan_035.jpg
+content/dataset/images/ceviche__ceviche de pescado_029.jpg
+content/dataset/images/papas__tortilla de papa ecuatoriana_153.jpeg
+content/dataset/images/pollo__pollo asado_173.jpg
+content/dataset/images/hot_dog_086.jpg
+content/dataset/images/chancho__chicharron_149.jpeg
+content/dataset/images/fideos_074.jpeg
+content/dataset/images/mote_080.jpg
+content/dataset/images/pizza_190.jpg
+content/dataset/images/chancho__chicharron_184.jpg
+content/dataset/images/mote_113.jpg
+content/dataset/images/patacon_039.jpeg
+content/dataset/images/tacos_143.jpg
+content/dataset/images/pimineto preparado_110.jpg
+content/dataset/images/pizza_021.jpg
+content/dataset/images/habas_056.jpeg
+content/dataset/images/chancho__chicharron_051.jpeg
+content/dataset/images/chancho__fritada_008.jpg
+content/dataset/images/fideos_075.jpeg
+content/dataset/images/garbanzos__garbanzos cocidos_168.jpeg
+content/dataset/images/guatita_035.jpeg
+content/dataset/images/pimineto preparado_054.jpg
+content/dataset/images/cuy__cuy asado_110.jpg
+content/dataset/images/chancho__chicharron_044.jpeg
+content/dataset/images/cuy__cuy frito_078.jpg
+content/dataset/images/pollo__pollo frito_196.jpg
+content/dataset/images/ceviche__ceviche de camarón_142.jpg
+content/dataset/images/encebollado_168.jpeg
+content/dataset/images/pimineto preparado_059.jpg
+content/dataset/images/seco de chivo_080.jpg
+content/dataset/images/fideos_072.jpeg
+content/dataset/images/cebolla_148.jpg
+content/dataset/images/frejol__menestra de frejol rojo_126.jpeg
+content/dataset/images/ceviche__ceviche de concha_020.jpg
+content/dataset/images/hamburguesa_116.jpg
+content/dataset/images/papas__tortilla de papa ecuatoriana_040.jpg
+content/dataset/images/fideos_163.jpeg
+content/dataset/images/cebolla_122.jpg
+content/dataset/images/carne__carne_frita_069.jpeg
+content/dataset/images/chochos_144.jpg
+content/dataset/images/frejol__menestra de frejol rojo_114.jpeg
+content/dataset/images/tostado_089.jpg
+content/dataset/images/pollo__pollo frito_194.jpg
+content/dataset/images/camaron__camarones al ajillo_033.jpg
+content/dataset/images/tacos_068.jpg
+content/dataset/images/carne__carne_frita_168.jpeg
+content/dataset/images/ceviche__ceviche de camarón_121.jpg
+content/dataset/images/ceviche__ceviche de camarón_055.jpg
+content/dataset/images/arroz_012.jpeg
+content/dataset/images/carne__carne_estofada_125.jpeg
+content/dataset/images/chancho__hornado ecuatoriano_011.jpg
+content/dataset/images/camaron__camarones cocidos_109.jpeg
+content/dataset/images/chancho__carne de cerdo cocida_118.jpeg
+content/dataset/images/yuca__yuca cocida_111.jpg
+content/dataset/images/pezcado__pescado a la plancha_099.jpg
+content/dataset/images/garbanzos__garbanzos cocidos_198.jpeg
+content/dataset/images/garbanzos__garbanzos cocidos_019.jpeg
+content/dataset/images/brocoli_181.jpg
+content/dataset/images/tostado_132.jpg
+content/dataset/images/pollo__pollo asado_068.jpg
+content/dataset/images/mote_142.jpg
+content/dataset/images/hamburguesa_171.jpg
+content/dataset/images/tacos_199.jpg
+content/dataset/images/papas__pure de papa_153.jpg
+content/dataset/images/brocoli_183.jpg
+content/dataset/images/patacon_022.jpeg
+content/dataset/images/cebolla_109.jpg
+content/dataset/images/pollo__pollo frito_157.jpg
+content/dataset/images/fideos_061.jpeg
+content/dataset/images/papas__pure de papa_192.jpg
+content/dataset/images/papas__tortilla de papa ecuatoriana_140.jpeg
+content/dataset/images/ceviche__ceviche de concha_143.jpg
+content/dataset/images/camaron__camarones cocidos_061.jpeg
+content/dataset/images/pizza_098.jpg
+content/dataset/images/hot_dog_063.jpg
+content/dataset/images/hot_dog_101.jpg
+content/dataset/images/pezcado__pescado frito_153.jpg
+content/dataset/images/chancho__carne de cerdo cocida_196.jpg
+content/dataset/images/verde__empanadas de verde_169.jpg
+content/dataset/images/chochos_072.jpg
+content/dataset/images/hamburguesa_026.jpg
+content/dataset/images/lechuga_058.jpg
+content/dataset/images/papas__papas fritas_191.jpg
+content/dataset/images/pimineto preparado_081.jpg
+content/dataset/images/pezcado__pescado a la plancha_049.jpg
+content/dataset/images/pollo__pollo frito_130.jpg
+content/dataset/images/carne__carne_estofada_106.jpeg
+content/dataset/images/papas__pure de papa_127.jpg
+content/dataset/images/ceviche__ceviche de concha_006.jpg
+content/dataset/images/pollo__pollo estofado ecuatoriano_110.jpg
+content/dataset/images/verde__tigrillo ecuatoriano_107.jpeg
+content/dataset/images/pollo__pollo estofado ecuatoriano_186.jpg
+content/dataset/images/lechuga_067.jpg
+content/dataset/images/verde__empanadas de verde_084.jpg
+content/dataset/images/pezcado__pescado a la plancha_023.jpg
+content/dataset/images/cangrejos_172.jpg
+content/dataset/images/locro de papa_060.jpeg
+content/dataset/images/brocoli_091.jpg
+content/dataset/images/camaron__camarones cocidos_098.jpg
+content/dataset/images/tacos_033.jpg
+content/dataset/images/ceviche__ceviche de pescado_112.jpg
+content/dataset/images/yuca__yuca cocida_144.jpg
+content/dataset/images/cangrejos_089.jpg
+content/dataset/images/ceviche__ceviche de pescado_118.jpg
+content/dataset/images/brocoli_114.jpg
+content/dataset/images/arroz_025.jpeg
+content/dataset/images/verde__empanadas de verde_086.jpg
+content/dataset/images/carne__carne_asada_031.jpeg
+content/dataset/images/camaron__camarones empanizados_116.jpg
+content/dataset/images/pizza_114.jpg
+content/dataset/images/pollo__pollo frito_060.jpg
+content/dataset/images/yuca__yuca frita_029.jpg
+content/dataset/images/cebolla_020.jpg
+content/dataset/images/tomate_089.jpg
+content/dataset/images/verde__bolon de verde_056.jpg
+content/dataset/images/papas__tortilla de papa ecuatoriana_082.jpg
+content/dataset/images/hot_dog_087.jpg
+content/dataset/images/pezcado__pescado al horno_162.jpg
+content/dataset/images/pezcado__pescado frito_166.jpg
+content/dataset/images/tomate_083.jpg
+content/dataset/images/pollo__pollo asado_060.jpg
+content/dataset/images/garbanzos__garbanzos cocidos_077.jpeg
+content/dataset/images/pizza_184.jpg
+content/dataset/images/yuca__yuca cocida_043.jpg
+content/dataset/images/chancho__chicharron_034.jpeg
+content/dataset/images/mote_118.jpg
+content/dataset/images/pezcado__pescado a la plancha_094.jpg
+content/dataset/images/chancho__hornado ecuatoriano_004.jpg
+content/dataset/images/camaron__camarones cocidos_015.jpg
+content/dataset/images/hot_dog_001.jpg
+content/dataset/images/carne__carne_frita_026.jpeg
+content/dataset/images/guatita_061.jpeg
+content/dataset/images/lechuga_108.jpg
+content/dataset/images/camaron__camarones cocidos_164.jpeg
+content/dataset/images/pollo__pollo frito_141.jpg
+content/dataset/images/fideos_178.jpeg
+content/dataset/images/papas__tortilla de papa ecuatoriana_038.jpg
+content/dataset/images/mote_171.jpg
+content/dataset/images/yuca__yuca frita_036.jpg
+content/dataset/images/camaron__camarones cocidos_133.jpeg
+content/dataset/images/zanahoria_101.jpg
+content/dataset/images/pizza_091.jpg
+content/dataset/images/frejol__menestra de frejol rojo_175.jpeg
+content/dataset/images/chancho__carne de cerdo cocida_184.jpeg
+content/dataset/images/pollo__pollo asado_099.jpg
+content/dataset/images/zanahoria_107.jpg
+content/dataset/images/yuca__yuca frita_190.jpg
+content/dataset/images/seco de chivo_030.jpg
+content/dataset/images/papas__papas fritas_126.jpg
+content/dataset/images/chancho__hornado ecuatoriano_081.jpg
+content/dataset/images/chancho__carne de cerdo cocida_102.jpeg
+content/dataset/images/brocoli_057.jpg
+content/dataset/images/papas__pure de papa_116.jpg
+content/dataset/images/encebollado_087.jpeg
+content/dataset/images/verde__tigrillo ecuatoriano_076.jpeg
+content/dataset/images/ceviche__ceviche de concha_149.jpg
+content/dataset/images/brocoli_092.jpg
+content/dataset/images/ceviche__ceviche de camarón_037.jpg
+content/dataset/images/hot_dog_008.jpg
+content/dataset/images/ceviche__ceviche de camarón_145.jpg
+content/dataset/images/pollo__pollo estofado ecuatoriano_143.jpg
+content/dataset/images/pezcado__pescado frito_026.jpg
+content/dataset/images/cuy__cuy asado_117.jpg
+content/dataset/images/cuy__cuy frito_179.jpg
+content/dataset/images/guatita_053.jpeg
+content/dataset/images/cuy__cuy asado_027.jpg
+content/dataset/images/chancho__hornado ecuatoriano_070.jpeg
+content/dataset/images/hamburguesa_139.jpg
+content/dataset/images/carne__carne_asada_141.jpeg
+content/dataset/images/verde__empanadas de verde_054.jpg
+content/dataset/images/camaron__camarones al ajillo_186.jpg
+content/dataset/images/papas__tortilla de papa ecuatoriana_112.jpeg
+content/dataset/images/fideos_042.jpeg
+content/dataset/images/hot_dog_106.jpg
+content/dataset/images/yuca__yuca frita_093.jpg
+content/dataset/images/lechuga_172.jpg
+content/dataset/images/chancho__fritada_143.jpeg
+content/dataset/images/camaron__camarones empanizados_069.jpg
+content/dataset/images/garbanzos__garbanzos cocidos_081.jpeg
+content/dataset/images/cuy__cuy asado_065.jpg
+content/dataset/images/camaron__camarones al ajillo_066.jpg
+content/dataset/images/papas__papas cocinadas_118.jpg
+content/dataset/images/papas__papas cocinadas_002.jpg
+content/dataset/images/habas_133.jpeg
+content/dataset/images/lechuga_194.jpg
+content/dataset/images/habas_098.jpeg
+content/dataset/images/papas__papas cocinadas_015.jpg
+content/dataset/images/mote_009.jpg
+content/dataset/images/cuy__cuy asado_196.jpg
+content/dataset/images/pimineto preparado_124.jpg
+content/dataset/images/cuy__cuy asado_163.jpg
+content/dataset/images/pezcado__pescado a la plancha_188.jpg
+content/dataset/images/frejol__menestra de frejol rojo_109.jpeg
+content/dataset/images/ceviche__ceviche de pescado_140.jpg
+content/dataset/images/verde__empanadas de verde_136.jpg
+content/dataset/images/verde__tigrillo ecuatoriano_053.jpg
+content/dataset/images/lechuga_126.jpg
+content/dataset/images/yuca__yuca cocida_082.jpg
+content/dataset/images/carne__carne_estofada_066.jpeg
+content/dataset/images/locro de papa_014.jpeg
+content/dataset/images/camaron__camarones empanizados_030.jpg
+content/dataset/images/locro de papa_113.jpeg
+content/dataset/images/camaron__camarones cocidos_160.jpeg
+content/dataset/images/yuca__yuca frita_188.jpg
+content/dataset/images/papas__papas cocinadas_009.jpg
+content/dataset/images/pan_036.jpg
+content/dataset/images/garbanzos__garbanzos cocidos_099.jpeg
+content/dataset/images/tomate_173.jpg
+content/dataset/images/cuy__cuy asado_018.jpg
+content/dataset/images/locro de papa_139.jpeg
+content/dataset/images/locro de papa_115.jpeg
+content/dataset/images/encebollado_005.jpeg
+content/dataset/images/habas_154.jpeg
+content/dataset/images/pollo__pollo estofado ecuatoriano_168.jpg
+content/dataset/images/cebolla_128.jpg
+content/dataset/images/ceviche__ceviche de concha_109.jpg
+content/dataset/images/ceviche__ceviche de camarón_025.jpg
+content/dataset/images/encebollado_028.jpeg
+content/dataset/images/carne__carne_asada_095.jpeg
+content/dataset/images/verde__empanadas de verde_039.jpg
+content/dataset/images/lechuga_090.png
+content/dataset/images/ceviche__ceviche de pescado_007.jpg
+content/dataset/images/carne__carne_frita_045.jpeg
+content/dataset/images/encebollado_193.jpeg
+content/dataset/images/habas_107.jpeg
+content/dataset/images/cuy__cuy asado_182.jpg
+content/dataset/images/chancho__chicharron_126.jpeg
+content/dataset/images/chancho__hornado ecuatoriano_055.jpg
+content/dataset/images/tomate_040.jpg
+content/dataset/images/chancho__carne de cerdo cocida_144.jpeg
+content/dataset/images/cuy__cuy asado_113.jpg
+content/dataset/images/papas__papas fritas_072.png
+content/dataset/images/pan_159.jpg
+content/dataset/images/hamburguesa_161.jpg
+content/dataset/images/carne__carne_asada_056.jpeg
+content/dataset/images/patacon_063.jpeg
+content/dataset/images/papas__papas cocinadas_019.jpg
+content/dataset/images/lechuga_072.jpg
+content/dataset/images/frejol__menestra de frejol rojo_002.jpeg
+content/dataset/images/pollo__pollo estofado ecuatoriano_077.jpg
+content/dataset/images/verde__tigrillo ecuatoriano_041.jpg
+content/dataset/images/chancho__hornado ecuatoriano_144.jpeg
+content/dataset/images/camaron__camarones al ajillo_137.jpg
+content/dataset/images/verde__tigrillo ecuatoriano_124.jpeg
+content/dataset/images/habas_195.jpeg
+content/dataset/images/pollo__pollo frito_043.jpg
+content/dataset/images/yuca__yuca cocida_167.jpg
+content/dataset/images/papas__papas fritas_166.jpg
+content/dataset/images/pizza_132.jpg
+content/dataset/images/hamburguesa_093.jpg
+content/dataset/images/pezcado__pescado a la plancha_003.jpg
+content/dataset/images/chochos_138.jpg
+content/dataset/images/carne__carne_frita_135.jpeg
+content/dataset/images/papas__pure de papa_024.jpg
+content/dataset/images/tomate_141.jpg
+content/dataset/images/hot_dog_124.jpg
+content/dataset/images/arroz_030.jpeg
+content/dataset/images/yuca__yuca frita_167.jpg
+content/dataset/images/garbanzos__garbanzos cocidos_023.jpeg
+content/dataset/images/habas_112.jpeg
+content/dataset/images/chochos_147.jpg
+content/dataset/images/papas__papas fritas_169.jpg
+content/dataset/images/chancho__fritada_066.jpg
+content/dataset/images/lechuga_030.jpg
+content/dataset/images/pollo__pollo frito_161.jpg
+content/dataset/images/pan_175.jpg
+content/dataset/images/verde__bolon de verde_156.jpg
+content/dataset/images/chochos_129.jpg
+content/dataset/images/cangrejos_168.jpg
+content/dataset/images/pollo__pollo estofado ecuatoriano_116.jpg
+content/dataset/images/encebollado_173.jpeg
+content/dataset/images/pollo__pollo estofado ecuatoriano_128.jpg
+content/dataset/images/camaron__camarones al ajillo_162.jpg
+content/dataset/images/patacon_122.jpeg
+content/dataset/images/chancho__carne de cerdo cocida_156.jpeg
+content/dataset/images/lechuga_079.jpg
+content/dataset/images/chancho__carne de cerdo cocida_039.jpeg
+content/dataset/images/tostado_085.jpg
+content/dataset/images/patacon_098.jpeg
+content/dataset/images/pezcado__pescado al horno_019.jpg
+content/dataset/images/camaron__camarones al ajillo_149.jpg
+content/dataset/images/verde__bolon de verde_110.png
+content/dataset/images/tostado_155.jpg
+content/dataset/images/patacon_030.jpeg
+content/dataset/images/habas_028.jpeg
+content/dataset/images/papas__papas fritas_136.jpg
+content/dataset/images/cuy__cuy frito_178.jpg
+content/dataset/images/pezcado__pescado a la plancha_108.jpg
+content/dataset/images/cebolla_129.jpg
+content/dataset/images/papas__tortilla de papa ecuatoriana_056.jpg
+content/dataset/images/brocoli_131.jpg
+content/dataset/images/pollo__pollo frito_177.jpg
+content/dataset/images/chochos_095.png
+content/dataset/images/guatita_014.jpeg
+content/dataset/images/hamburguesa_136.jpg
+content/dataset/images/choclo_191.jpg
+content/dataset/images/tacos_053.jpg
+content/dataset/images/habas_052.jpeg
+content/dataset/images/verde__bolon de verde_097.jpg
+content/dataset/images/hot_dog_096.jpg
+content/dataset/images/encebollado_150.jpeg
+content/dataset/images/cuy__cuy frito_041.jpg
+content/dataset/images/papas__pure de papa_059.jpg
+content/dataset/images/choclo_058.jpg
+content/dataset/images/chancho__hornado ecuatoriano_134.jpeg
+content/dataset/images/papas__papas cocinadas_157.jpg
+content/dataset/images/chancho__fritada_153.jpeg
+content/dataset/images/chancho__carne de cerdo cocida_074.jpg
+content/dataset/images/arroz_107.jpeg
+content/dataset/images/patacon_070.jpeg
+content/dataset/images/pollo__pollo asado_139.jpg
+content/dataset/images/pezcado__pescado frito_193.jpg
+content/dataset/images/pezcado__pescado frito_143.jpg
+content/dataset/images/cuy__cuy frito_082.jpg
+content/dataset/images/chancho__chicharron_139.webp
+content/dataset/images/carne__carne_asada_171.jpeg
+content/dataset/images/ceviche__ceviche de pescado_040.jpg
+content/dataset/images/camaron__camarones cocidos_072.jpg
+content/dataset/images/arroz_024.jpeg
+content/dataset/images/verde__empanadas de verde_065.jpg
+content/dataset/images/pollo__pollo estofado ecuatoriano_059.webp
+content/dataset/images/camaron__camarones al ajillo_196.jpg
+content/dataset/images/verde__empanadas de verde_091.jpg
+content/dataset/images/patacon_015.jpeg
+content/dataset/images/papas__papas cocinadas_016.jpg
+content/dataset/images/ceviche__ceviche de pescado_095.jpg
+content/dataset/images/encebollado_161.jpeg
+content/dataset/images/ceviche__ceviche de camarón_062.jpg
+content/dataset/images/pizza_110.jpg
+content/dataset/images/cuy__cuy asado_028.jpg
+content/dataset/images/tacos_045.jpg
+content/dataset/images/mote_091.jpg
+content/dataset/images/carne__carne_estofada_107.jpeg
+content/dataset/images/verde__empanadas de verde_088.jpg
+content/dataset/images/guatita_133.jpeg
+content/dataset/images/yuca__yuca frita_183.jpg
+content/dataset/images/pan_172.jpg
+content/dataset/images/cuy__cuy frito_142.jpg
+content/dataset/images/ceviche__ceviche de camarón_077.jpg
+content/dataset/images/mote_117.jpg
+content/dataset/images/chancho__chicharron_143.jpeg
+content/dataset/images/garbanzos__garbanzos cocidos_094.jpeg
+content/dataset/images/chancho__chicharron_122.jpeg
+content/dataset/images/carne__carne_asada_176.jpeg
+content/dataset/images/pollo__pollo asado_177.jpg
+content/dataset/images/papas__papas cocinadas_091.jpg
+content/dataset/images/yuca__yuca cocida_019.jpg
+content/dataset/images/pollo__pollo estofado ecuatoriano_060.png
+content/dataset/images/hot_dog_055.jpg
+content/dataset/images/pollo__pollo estofado ecuatoriano_160.jpg
+content/dataset/images/yuca__yuca frita_015.jpg
+content/dataset/images/choclo_061.jpg
+content/dataset/images/pollo__pollo asado_091.jpg
+content/dataset/images/cuy__cuy asado_036.jpg
+content/dataset/images/pizza_150.jpg
+content/dataset/images/pimineto preparado_183.jpg
+content/dataset/images/cuy__cuy frito_099.jpg
+content/dataset/images/chochos_136.jpg
+content/dataset/images/garbanzos__garbanzos cocidos_133.jpeg
+content/dataset/images/papas__tortilla de papa ecuatoriana_144.jpeg
+content/dataset/images/carne__carne_frita_177.jpeg
+content/dataset/images/pimineto preparado_046.jpg
+content/dataset/images/hamburguesa_188.jpg
+content/dataset/images/patacon_181.jpeg
+content/dataset/images/carne__carne_estofada_116.jpeg
+content/dataset/images/habas_141.jpeg
+content/dataset/images/camaron__camarones al ajillo_105.jpg
+content/dataset/images/guatita_114.jpeg
+content/dataset/images/pollo__pollo estofado ecuatoriano_148.jpg
+content/dataset/images/papas__papas fritas_115.webp
+content/dataset/images/garbanzos__garbanzos cocidos_021.jpeg
+content/dataset/images/verde__bolon de verde_096.jpg
+content/dataset/images/cebolla_053.jpg
+content/dataset/images/frejol__menestra de frejol rojo_004.jpeg
+content/dataset/images/chancho__hornado ecuatoriano_074.jpg
+content/dataset/images/hot_dog_100.jpg
+content/dataset/images/ceviche__ceviche de camarón_052.jpg
+content/dataset/images/tacos_018.jpg
+content/dataset/images/ceviche__ceviche de concha_025.jpg
+content/dataset/images/yuca__yuca frita_023.jpg
+content/dataset/images/camaron__camarones al ajillo_158.jpg
+content/dataset/images/pan_118.jpg
+content/dataset/images/pezcado__pescado al horno_129.jpg
+content/dataset/images/papas__papas fritas_038.jpg
+content/dataset/images/chancho__hornado ecuatoriano_196.jpeg
+content/dataset/images/carne__carne_frita_117.jpeg
+content/dataset/images/pezcado__pescado a la plancha_067.jpg
+content/dataset/images/frejol__menestra de frejol rojo_027.jpeg
+content/dataset/images/guatita_045.jpeg
+content/dataset/images/tomate_032.jpg
+content/dataset/images/carne__carne_frita_127.jpeg
+content/dataset/images/verde__bolon de verde_059.jpg
+content/dataset/images/pizza_001.jpg
+content/dataset/images/papas__papas cocinadas_018.jpg
+content/dataset/images/papas__tortilla de papa ecuatoriana_119.jpeg
+content/dataset/images/hamburguesa_110.jpg
+content/dataset/images/fideos_009.jpeg
+content/dataset/images/tostado_006.jpg
+content/dataset/images/fideos_052.jpeg
+content/dataset/images/zanahoria_149.jpg
+content/dataset/images/ceviche__ceviche de concha_031.jpg
+content/dataset/images/encebollado_139.jpeg
+content/dataset/images/mote_174.jpg
+content/dataset/images/ceviche__ceviche de pescado_083.jpg
+content/dataset/images/camaron__camarones al ajillo_126.jpg
+content/dataset/images/pizza_035.jpg
+content/dataset/images/pollo__pollo asado_112.jpg
+content/dataset/images/habas_091.jpeg
+content/dataset/images/yuca__yuca frita_113.jpg
+content/dataset/images/carne__carne_asada_133.jpeg
+content/dataset/images/pan_059.jpg
+content/dataset/images/cebolla_143.jpg
+content/dataset/images/pan_005.jpg
+content/dataset/images/carne__carne_estofada_009.jpeg
+content/dataset/images/cangrejos_197.jpg
+content/dataset/images/arroz_135.jpeg
+content/dataset/images/lechuga_161.jpg
+content/dataset/images/pezcado__pescado al horno_083.jpg
+content/dataset/images/ceviche__ceviche de camarón_172.jpg
+content/dataset/images/chancho__chicharron_080.jpeg
+content/dataset/images/tacos_099.jpg
+content/dataset/images/ceviche__ceviche de pescado_078.jpg
+content/dataset/images/brocoli_195.jpg
+content/dataset/images/pezcado__pescado al horno_027.jpg
+content/dataset/images/hot_dog_111.jpg
+content/dataset/images/lechuga_052.jpg
+content/dataset/images/tacos_004.jpg
+content/dataset/images/pezcado__pescado al horno_184.jpg
+content/dataset/images/papas__papas cocinadas_168.jpg
+content/dataset/images/brocoli_099.jpg
+content/dataset/images/garbanzos__garbanzos cocidos_102.jpeg
+content/dataset/images/garbanzos__garbanzos cocidos_110.jpeg
+content/dataset/images/mote_041.jpg
+content/dataset/images/papas__papas fritas_030.jpg
+content/dataset/images/hot_dog_114.jpg
+content/dataset/images/pollo__pollo estofado ecuatoriano_041.jpg
+content/dataset/images/papas__papas fritas_177.jpg
+content/dataset/images/camaron__camarones empanizados_166.jpg
+content/dataset/images/camaron__camarones cocidos_128.jpeg
+content/dataset/images/cuy__cuy asado_165.jpg
+content/dataset/images/pimineto preparado_174.jpg
+content/dataset/images/carne__carne_asada_050.jpeg
+content/dataset/images/ceviche__ceviche de camarón_117.jpg
+content/dataset/images/cebolla_012.jpg
+content/dataset/images/cebolla_094.jpg
+content/dataset/images/chochos_014.jpg
+content/dataset/images/pollo__pollo frito_065.jpg
+content/dataset/images/habas_008.jpeg
+content/dataset/images/pollo__pollo frito_147.jpg
+content/dataset/images/verde__tigrillo ecuatoriano_189.jpeg
+content/dataset/images/carne__carne_estofada_103.jpeg
+content/dataset/images/patacon_089.jpeg
+content/dataset/images/mote_100.jpg
+content/dataset/images/pollo__pollo frito_155.jpg
+content/dataset/images/choclo_109.jpg
+content/dataset/images/ceviche__ceviche de camarón_100.jpg
+content/dataset/images/chochos_043.jpg
+content/dataset/images/carne__carne_frita_121.jpeg
+content/dataset/images/hamburguesa_020.jpg
+content/dataset/images/chancho__chicharron_133.jpeg
+content/dataset/images/chancho__hornado ecuatoriano_030.jpg
+content/dataset/images/chancho__hornado ecuatoriano_087.jpeg
+content/dataset/images/fideos_179.jpeg
+content/dataset/images/choclo_001.jpg
+content/dataset/images/verde__bolon de verde_037.jpg
+content/dataset/images/chancho__hornado ecuatoriano_117.jpeg
+content/dataset/images/tacos_108.jpg
+content/dataset/images/papas__tortilla de papa ecuatoriana_137.jpeg
+content/dataset/images/lechuga_044.jpg
+content/dataset/images/papas__pure de papa_002.jpg
+content/dataset/images/carne__carne_estofada_002.jpeg
+content/dataset/images/fideos_181.jpeg
+content/dataset/images/verde__bolon de verde_036.jpg
+content/dataset/images/pizza_164.jpg
+content/dataset/images/encebollado_200.jpeg
+content/dataset/images/tostado_083.png
+content/dataset/images/pezcado__pescado a la plancha_144.jpg
+content/dataset/images/choclo_124.jpg
+content/dataset/images/encebollado_190.jpeg
+content/dataset/images/pimineto preparado_149.jpg
+content/dataset/images/locro de papa_017.jpeg
+content/dataset/images/carne__carne_estofada_188.jpeg
+content/dataset/images/mote_097.jpg
+content/dataset/images/chancho__chicharron_061.jpg
+content/dataset/images/pezcado__pescado a la plancha_026.jpg
+content/dataset/images/papas__papas fritas_156.jpg
+content/dataset/images/papas__tortilla de papa ecuatoriana_004.jpg
+content/dataset/images/cangrejos_002.jpg
+content/dataset/images/pollo__pollo estofado ecuatoriano_051.jpg
+content/dataset/images/cuy__cuy frito_057.jpg
+content/dataset/images/fideos_063.jpeg
+content/dataset/images/chancho__hornado ecuatoriano_183.jpeg
+content/dataset/images/chancho__fritada_179.jpeg
+content/dataset/images/camaron__camarones empanizados_029.jpg
+content/dataset/images/verde__bolon de verde_048.jpg
+content/dataset/images/tacos_011.jpg
+content/dataset/images/hot_dog_013.jpg
+content/dataset/images/pimineto preparado_111.jpg
+content/dataset/images/yuca__yuca cocida_138.jpg
+content/dataset/images/pizza_107.jpg
+content/dataset/images/choclo_075.jpg
+content/dataset/images/lechuga_074.jpg
+content/dataset/images/zanahoria_182.jpg
+content/dataset/images/seco de chivo_016.jpg
+content/dataset/images/verde__empanadas de verde_062.jpg
+content/dataset/images/habas_198.jpeg
+content/dataset/images/pizza_090.jpg
+content/dataset/images/cuy__cuy asado_045.webp
+content/dataset/images/choclo_107.jpg
+content/dataset/images/brocoli_171.jpg
+content/dataset/images/papas__papas cocinadas_085.jpg
+content/dataset/images/camaron__camarones al ajillo_045.jpg
+content/dataset/images/papas__papas cocinadas_185.jpg
+content/dataset/images/lechuga_068.jpg
+content/dataset/images/mote_160.jpg
+content/dataset/images/seco de chivo_099.jpg
+content/dataset/images/pan_034.jpg
+content/dataset/images/zanahoria_088.jpg
+content/dataset/images/verde__tigrillo ecuatoriano_106.jpeg
+content/dataset/images/camaron__camarones cocidos_026.jpeg
+content/dataset/images/encebollado_189.jpeg
+content/dataset/images/mote_089.jpg
+content/dataset/images/tostado_032.jpg
+content/dataset/images/chochos_071.jpg
+content/dataset/images/camaron__camarones al ajillo_188.jpg
+content/dataset/images/hot_dog_118.jpg
+content/dataset/images/camaron__camarones empanizados_064.webp
+content/dataset/images/carne__carne_estofada_129.jpeg
+content/dataset/images/pollo__pollo frito_069.jpg
+content/dataset/images/chancho__hornado ecuatoriano_150.jpeg
+content/dataset/images/habas_012.jpeg
+content/dataset/images/brocoli_105.jpg
+content/dataset/images/camaron__camarones empanizados_111.jpg
+content/dataset/images/pezcado__pescado al horno_077.jpg
+content/dataset/images/verde__empanadas de verde_044.jpg
+content/dataset/images/pollo__pollo asado_022.jpg
+content/dataset/images/cebolla_033.jpg
+content/dataset/images/ceviche__ceviche de concha_189.jpg
+content/dataset/images/lechuga_175.jpg
+content/dataset/images/papas__papas fritas_018.jpg
+content/dataset/images/chancho__hornado ecuatoriano_043.jpg
+content/dataset/images/pezcado__pescado frito_086.jpg
+content/dataset/images/cebolla_187.jpg
+content/dataset/images/cebolla_103.jpg
+content/dataset/images/chancho__hornado ecuatoriano_114.jpeg
+content/dataset/images/camaron__camarones empanizados_088.jpg
+content/dataset/images/ceviche__ceviche de concha_040.jpg
+content/dataset/images/papas__papas fritas_138.jpg
+content/dataset/images/chochos_127.jpg
+content/dataset/images/chancho__chicharron_069.jpg
+content/dataset/images/encebollado_119.jpeg
+content/dataset/images/hot_dog_089.jpg
+content/dataset/images/camaron__camarones cocidos_129.jpg
+content/dataset/images/pizza_163.jpg
+content/dataset/images/verde__bolon de verde_015.jpg
+content/dataset/images/camaron__camarones al ajillo_155.jpg
+content/dataset/images/verde__empanadas de verde_007.jpg
+content/dataset/images/pollo__pollo asado_144.jpg
+content/dataset/images/verde__tigrillo ecuatoriano_112.jpeg
+content/dataset/images/cangrejos_073.jpg
+content/dataset/images/locro de papa_040.jpeg
+content/dataset/images/brocoli_146.jpg
+content/dataset/images/yuca__yuca frita_079.jpg
+content/dataset/images/papas__papas fritas_087.jpg
+content/dataset/images/chancho__chicharron_195.png
+content/dataset/images/patacon_197.jpeg
+content/dataset/images/habas_024.jpeg
+content/dataset/images/carne__carne_estofada_139.jpeg
+content/dataset/images/pezcado__pescado frito_170.jpg
+content/dataset/images/camaron__camarones cocidos_055.jpeg
+content/dataset/images/cuy__cuy asado_112.jpg
+content/dataset/images/chancho__fritada_105.jpeg
+content/dataset/images/pezcado__pescado a la plancha_052.jpg
+content/dataset/images/chancho__carne de cerdo cocida_153.jpeg
+content/dataset/images/pan_109.jpg
+content/dataset/images/brocoli_056.jpg
+content/dataset/images/encebollado_170.jpeg
+content/dataset/images/cebolla_045.jpg
+content/dataset/images/chancho__chicharron_006.jpeg
+content/dataset/images/papas__tortilla de papa ecuatoriana_180.jpeg
+content/dataset/images/brocoli_103.jpg
+content/dataset/images/papas__pure de papa_102.jpg
+content/dataset/images/guatita_195.jpeg
+content/dataset/images/chancho__chicharron_151.jpeg
+content/dataset/images/lechuga_143.jpg
+content/dataset/images/patacon_126.jpeg
+content/dataset/images/fideos_132.jpeg
+content/dataset/images/pollo__pollo asado_020.jpg
+content/dataset/images/chancho__carne de cerdo cocida_017.jpg
+content/dataset/images/ceviche__ceviche de concha_194.jpg
+content/dataset/images/pollo__pollo frito_102.jpg
+content/dataset/images/seco de chivo_077.jpg
+content/dataset/images/mote_037.jpg
+content/dataset/images/pezcado__pescado al horno_195.jpg
+content/dataset/images/encebollado_038.jpeg
+content/dataset/images/camaron__camarones empanizados_114.jpg
+content/dataset/images/tacos_058.jpg
+content/dataset/images/lechuga_102.jpg
+content/dataset/images/ceviche__ceviche de concha_034.jpg
+content/dataset/images/chancho__chicharron_030.jpeg
+content/dataset/images/verde__tigrillo ecuatoriano_024.jpg
+content/dataset/images/pan_075.jpg
+content/dataset/images/pollo__pollo estofado ecuatoriano_074.jpg
+content/dataset/images/guatita_020.jpeg
+content/dataset/images/hamburguesa_154.jpg
+content/dataset/images/pezcado__pescado al horno_110.jpg
+content/dataset/images/pezcado__pescado frito_033.jpg
+content/dataset/images/camaron__camarones empanizados_055.jpg
+content/dataset/images/cebolla_162.jpg
+content/dataset/images/tomate_197.jpg
+content/dataset/images/papas__papas fritas_083.jpg
+content/dataset/images/mote_121.jpg
+content/dataset/images/habas_114.jpeg
+content/dataset/images/chancho__fritada_128.jpeg
+content/dataset/images/ceviche__ceviche de concha_168.jpg
+content/dataset/images/seco de chivo_189.jpg
+content/dataset/images/cuy__cuy frito_149.jpg
+content/dataset/images/papas__tortilla de papa ecuatoriana_086.jpeg
+content/dataset/images/garbanzos__garbanzos cocidos_065.jpeg
+content/dataset/images/camaron__camarones empanizados_123.jpg
+content/dataset/images/papas__papas fritas_088.webp
+content/dataset/images/papas__pure de papa_200.jpg
+content/dataset/images/verde__empanadas de verde_008.jpg
+content/dataset/images/pimineto preparado_088.jpg
+content/dataset/images/patacon_138.jpeg
+content/dataset/images/chancho__fritada_044.webp
+content/dataset/images/carne__carne_asada_178.jpeg
+content/dataset/images/lechuga_154.jpg
+content/dataset/images/pizza_116.jpg
+content/dataset/images/verde__bolon de verde_095.jpg
+content/dataset/images/seco de chivo_070.jpg
+content/dataset/images/tacos_171.jpg
+content/dataset/images/papas__papas cocinadas_107.jpg
+content/dataset/images/cuy__cuy asado_154.jpg
+content/dataset/images/cangrejos_008.jpg
+content/dataset/images/chancho__fritada_063.jpg
+content/dataset/images/papas__tortilla de papa ecuatoriana_089.jpeg
+content/dataset/images/mote_096.jpg
+content/dataset/images/hot_dog_188.jpg
+content/dataset/images/habas_175.jpeg
+content/dataset/images/carne__carne_asada_043.jpeg
+content/dataset/images/carne__carne_frita_102.jpeg
+content/dataset/images/brocoli_174.jpg
+content/dataset/images/chancho__chicharron_115.jpeg
+content/dataset/images/ceviche__ceviche de concha_128.jpg
+content/dataset/images/guatita_158.jpeg
+content/dataset/images/pan_152.jpg
+content/dataset/images/mote_081.jpg
+content/dataset/images/tostado_061.jpg
+content/dataset/images/chancho__carne de cerdo cocida_082.jpeg
+content/dataset/images/chancho__chicharron_127.jpeg
+content/dataset/images/fideos_051.jpeg
+content/dataset/images/cuy__cuy asado_181.jpg
+content/dataset/images/papas__papas cocinadas_103.jpg
+content/dataset/images/carne__carne_frita_196.jpeg
+content/dataset/images/carne__carne_asada_066.jpeg
+content/dataset/images/choclo_080.webp
+content/dataset/images/yuca__yuca frita_121.jpg
+content/dataset/images/carne__carne_asada_098.jpeg
+content/dataset/images/tomate_055.jpg
+content/dataset/images/chancho__chicharron_134.jpeg
+content/dataset/images/mote_053.jpg
+content/dataset/images/cuy__cuy frito_044.jpg
+content/dataset/images/tomate_048.jpg
+content/dataset/images/pan_135.jpg
+content/dataset/images/camaron__camarones cocidos_117.jpeg
+content/dataset/images/ceviche__ceviche de concha_012.jpg
+content/dataset/images/encebollado_116.jpeg
+content/dataset/images/pollo__pollo asado_008.jpg
+content/dataset/images/fideos_077.jpeg
+content/dataset/images/zanahoria_121.jpg
+content/dataset/images/tostado_131.jpg
+content/dataset/images/patacon_166.jpeg
+content/dataset/images/guatita_057.jpeg
+content/dataset/images/cangrejos_104.jpg
+content/dataset/images/habas_140.jpeg
+content/dataset/images/habas_103.jpeg
+content/dataset/images/carne__carne_frita_065.jpeg
+content/dataset/images/chancho__carne de cerdo cocida_091.jpg
+content/dataset/images/chancho__carne de cerdo cocida_125.jpg
+content/dataset/images/verde__tigrillo ecuatoriano_069.jpg
+content/dataset/images/pizza_007.jpg
+content/dataset/images/papas__papas fritas_098.jpg
+content/dataset/images/yuca__yuca cocida_058.jpg
+content/dataset/images/chancho__carne de cerdo cocida_134.jpeg
+content/dataset/images/camaron__camarones empanizados_058.webp
+content/dataset/images/ceviche__ceviche de concha_093.jpg
+content/dataset/images/pezcado__pescado a la plancha_036.jpg
+content/dataset/images/papas__papas fritas_020.jpg
+content/dataset/images/hot_dog_149.jpg
+content/dataset/images/fideos_012.jpeg
+content/dataset/images/chancho__chicharron_056.jpg
+content/dataset/images/papas__papas fritas_196.jpg
+content/dataset/images/seco de chivo_087.jpg
+content/dataset/images/encebollado_121.jpeg
+content/dataset/images/pimineto preparado_099.jpg
+content/dataset/images/habas_073.jpeg
+content/dataset/images/chancho__carne de cerdo cocida_161.jpeg
+content/dataset/images/lechuga_087.jpg
+content/dataset/images/hot_dog_179.jpg
+content/dataset/images/yuca__yuca frita_040.jpg
+content/dataset/images/yuca__yuca cocida_030.jpg
+content/dataset/images/pan_108.jpg
+content/dataset/images/seco de chivo_139.jpg
+content/dataset/images/zanahoria_125.jpg
+content/dataset/images/camaron__camarones empanizados_086.jpg
+content/dataset/images/hot_dog_105.jpg
+content/dataset/images/carne__carne_asada_108.jpeg
+content/dataset/images/camaron__camarones cocidos_080.jpeg
+content/dataset/images/lechuga_195.jpg
+content/dataset/images/papas__pure de papa_078.jpg
+content/dataset/images/pollo__pollo estofado ecuatoriano_058.jpg
+content/dataset/images/ceviche__ceviche de concha_117.jpg
+content/dataset/images/yuca__yuca cocida_026.jpg
+content/dataset/images/cebolla_054.jpg
+content/dataset/images/papas__papas fritas_066.jpg
+content/dataset/images/cuy__cuy frito_139.jpg
+content/dataset/images/carne__carne_asada_161.jpeg
+content/dataset/images/verde__bolon de verde_047.webp
+content/dataset/images/choclo_084.jpg
+content/dataset/images/ceviche__ceviche de pescado_057.jpg
+content/dataset/images/arroz_132.jpeg
+content/dataset/images/papas__tortilla de papa ecuatoriana_171.jpeg
+content/dataset/images/pezcado__pescado al horno_137.jpg
+content/dataset/images/garbanzos__garbanzos cocidos_026.jpeg
+content/dataset/images/papas__pure de papa_114.jpg
+content/dataset/images/chancho__carne de cerdo cocida_016.jpeg
+content/dataset/images/pan_041.jpg
+content/dataset/images/camaron__camarones empanizados_052.jpg
+content/dataset/images/ceviche__ceviche de pescado_068.webp
+content/dataset/images/mote_152.jpg
+content/dataset/images/cebolla_177.jpg
+content/dataset/images/pollo__pollo estofado ecuatoriano_151.jpg
+content/dataset/images/yuca__yuca cocida_194.jpg
+content/dataset/images/carne__carne_asada_200.jpeg
+content/dataset/images/zanahoria_128.jpg
+content/dataset/images/ceviche__ceviche de pescado_021.jpg
+content/dataset/images/chancho__fritada_058.jpg
+content/dataset/images/camaron__camarones empanizados_117.jpg
+content/dataset/images/chancho__chicharron_196.jpeg
+content/dataset/images/carne__carne_frita_086.jpeg
+content/dataset/images/garbanzos__garbanzos cocidos_142.jpeg
+content/dataset/images/guatita_010.jpeg
+content/dataset/images/cuy__cuy asado_077.jpg
+content/dataset/images/papas__pure de papa_134.jpg
+content/dataset/images/choclo_154.jpg
+content/dataset/images/ceviche__ceviche de concha_062.jpg
+content/dataset/images/camaron__camarones empanizados_080.jpg
+content/dataset/images/patacon_031.jpeg
+content/dataset/images/camaron__camarones cocidos_132.jpeg
+content/dataset/images/ceviche__ceviche de concha_050.jpg
+content/dataset/images/chancho__hornado ecuatoriano_002.jpg
+content/dataset/images/habas_061.jpeg
+content/dataset/images/arroz_010.jpeg
+content/dataset/images/garbanzos__garbanzos cocidos_049.jpeg
+content/dataset/images/cebolla_131.jpg
+content/dataset/images/encebollado_078.jpeg
+content/dataset/images/pezcado__pescado al horno_017.jpg
+content/dataset/images/habas_049.jpeg
+content/dataset/images/ceviche__ceviche de camarón_059.jpg
+content/dataset/images/verde__bolon de verde_014.jpg
+content/dataset/images/cebolla_075.jpg
+content/dataset/images/tacos_074.jpg
+content/dataset/images/chochos_118.jpg
+content/dataset/images/papas__tortilla de papa ecuatoriana_081.jpeg
+content/dataset/images/pimineto preparado_170.jpg
+content/dataset/images/papas__tortilla de papa ecuatoriana_182.jpeg
+content/dataset/images/pan_139.jpg
+content/dataset/images/lechuga_095.jpg
+content/dataset/images/yuca__yuca frita_005.jpg
+content/dataset/images/ceviche__ceviche de pescado_160.jpg
+content/dataset/images/pan_133.jpg
+content/dataset/images/cebolla_031.jpg
+content/dataset/images/tomate_135.jpg
+content/dataset/images/pollo__pollo estofado ecuatoriano_179.jpg
+content/dataset/images/pezcado__pescado al horno_182.jpg
+content/dataset/images/verde__tigrillo ecuatoriano_037.jpg
+content/dataset/images/brocoli_025.jpg
+content/dataset/images/choclo_128.jpg
+content/dataset/images/cebolla_032.jpg
+content/dataset/images/camaron__camarones cocidos_094.jpg
+content/dataset/images/cuy__cuy asado_021.jpg
+content/dataset/images/arroz_162.jpeg
+content/dataset/images/verde__empanadas de verde_047.jpg
+content/dataset/images/seco de chivo_135.jpg
+content/dataset/images/pan_076.jpg
+content/dataset/images/frejol__menestra de frejol rojo_197.jpeg
+content/dataset/images/papas__papas cocinadas_153.jpg
+content/dataset/images/brocoli_061.jpg
+content/dataset/images/verde__bolon de verde_010.jpg
+content/dataset/images/pezcado__pescado frito_056.jpg
+content/dataset/images/ceviche__ceviche de pescado_018.jpg
+content/dataset/images/pollo__pollo estofado ecuatoriano_035.webp
+content/dataset/images/papas__papas cocinadas_069.jpg
+content/dataset/images/verde__empanadas de verde_180.jpg
+content/dataset/images/guatita_186.jpeg
+content/dataset/images/choclo_070.jpg
+content/dataset/images/locro de papa_144.jpeg
+content/dataset/images/ceviche__ceviche de concha_083.png
+content/dataset/images/pollo__pollo frito_035.jpg
+content/dataset/images/camaron__camarones empanizados_110.webp
+content/dataset/images/cuy__cuy asado_092.jpg
+content/dataset/images/yuca__yuca cocida_051.jpg
+content/dataset/images/habas_169.jpeg
+content/dataset/images/pimineto preparado_105.jpg
+content/dataset/images/cuy__cuy asado_069.jpg
+content/dataset/images/ceviche__ceviche de concha_114.jpg
+content/dataset/images/ceviche__ceviche de pescado_035.jpg
+content/dataset/images/yuca__yuca frita_088.jpg
+content/dataset/images/brocoli_137.jpg
+content/dataset/images/zanahoria_148.jpg
+content/dataset/images/camaron__camarones cocidos_185.jpeg
+content/dataset/images/papas__papas cocinadas_142.jpg
+content/dataset/images/lechuga_136.jpg
+content/dataset/images/pezcado__pescado a la plancha_092.jpg
+content/dataset/images/lechuga_117.jpg
+content/dataset/images/pezcado__pescado al horno_159.jpg
+content/dataset/images/guatita_103.jpeg
+content/dataset/images/verde__empanadas de verde_135.jpg
+content/dataset/images/arroz_126.jpeg
+content/dataset/images/ceviche__ceviche de pescado_041.jpg
+content/dataset/images/pimineto preparado_080.jpg
+content/dataset/images/tacos_180.jpg
+content/dataset/images/fideos_199.jpeg
+content/dataset/images/yuca__yuca frita_165.jpg
+content/dataset/images/pollo__pollo frito_110.jpg
+content/dataset/images/ceviche__ceviche de concha_024.jpg
+content/dataset/images/papas__pure de papa_143.jpg
+content/dataset/images/pimineto preparado_138.jpg
+content/dataset/images/zanahoria_070.jpg
+content/dataset/images/chancho__hornado ecuatoriano_072.jpg
+content/dataset/images/yuca__yuca frita_062.jpg
+content/dataset/images/locro de papa_011.jpeg
+content/dataset/images/papas__pure de papa_004.jpg
+content/dataset/images/cuy__cuy frito_006.jpg
+content/dataset/images/papas__papas cocinadas_023.jpg
+content/dataset/images/papas__papas cocinadas_028.webp
+content/dataset/images/fideos_011.jpeg

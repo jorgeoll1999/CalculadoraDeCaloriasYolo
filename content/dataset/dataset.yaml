@@ -1,0 +1,69 @@
+names:
+  0: carne frita
+  1: hot
+  2: pizza
+  3: tacos
+  4: hamburguesa
+  5: fideos
+  6: arroz
+  7: lentejas rojas
+  8: ensalada de garbanzos
+  9: habas
+  10: lentejas verdes
+  11: pan
+  12: guatita
+  13: lentenjavarias
+  14: frejol canario
+  15: frejol rojo
+  16: lentejas pardinas
+  17: menestra de frejol rojo
+  18: locro de papa
+  19: camote
+  20: pure de papa
+  21: pimineto preparado
+  22: papas fritas
+  23: zanahoria
+  24: pollo estofado ecuatoriano
+  25: cebolla
+  26: tostado
+  27: empanadas de verde
+  28: tomate
+  29: encebollado
+  30: garbanzos cocidos
+  31: cuy asado
+  32: seco de chivo
+  33: camarones al ajillo
+  34: pollo asado
+  35: brocoli
+  36: papas cocinadas
+  37: lechuga
+  38: yuca frita
+  39: pescado al horno
+  40: pescado a la plancha
+  41: "ceviche de camar\xF3n"
+  42: pescado frito
+  43: pollo frito
+  44: chochos
+  45: choclo
+  46: yuca cocida
+  47: bolon de verde
+  48: camarones empanizados
+  49: ceviche de pescado
+  50: ceviche de concha
+  51: cangrejos
+  52: mote
+  53: cuy frito
+  54: carne de cerdo cocida
+  55: tortilla de papa ecuatoriana
+  56: camarones cocidos
+  57: chicharron
+  58: fritada
+  59: hornado ecuatoriano
+  60: tigrillo ecuatoriano
+  61: carne asada
+  62: carne estofada
+  63: patacon
+path: C:\Users\Jorge Ortega\Desktop\tesis.2\calculadoradecalorias\content\dataset
+test: C:\Users\Jorge Ortega\Desktop\tesis.2\calculadoradecalorias\content\dataset\splits\test.txt
+train: C:\Users\Jorge Ortega\Desktop\tesis.2\calculadoradecalorias\content\dataset\splits\train_balanced_custom.txt
+val: C:\Users\Jorge Ortega\Desktop\tesis.2\calculadoradecalorias\content\dataset\splits\val.txt
